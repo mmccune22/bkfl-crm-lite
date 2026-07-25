@@ -2785,7 +2785,7 @@ function SettingsPage(){
               <span style={{fontSize:13,fontWeight:700,color:"#3d5c43",textTransform:"uppercase",letterSpacing:"0.5px"}}>Counseling Class</span>
             </div>
             <div style={{padding:"18px 24px"}}>
-              <p style={{fontSize:13,color:"#666",lineHeight:1.65,margin:"0 0 16px"}}>The intake{"\u2019"}s counseling page sends every debtor to your firm{"\u2019"}s class provider using these two values. They are per-firm settings {"\u2014"} the debtor-facing wording stays generic and never names the provider. When the debtor signs up with your attorney code, the class cost is covered and your firm receives the certificate automatically.</p>
+              <p style={{fontSize:13,color:"#666",lineHeight:1.65,margin:"0 0 16px"}}>The intake{"\u2019"}s counseling page sends every debtor to your firm{"\u2019"}s class provider using these two values. The class is taken entirely outside BK FastLane {"\u2014"} we simply deliver your link and attorney code through the intake. Whatever arrangement your firm has with its provider (pricing, codes, certificates) stays exactly as it is. The debtor-facing wording stays generic and never names the provider.</p>
               <div style={{marginBottom:14}}>
                 <label style={{fontSize:12,fontWeight:600,color:"#666",marginBottom:4,display:"block"}}>Class Link</label>
                 <input value={counseling.link} onChange={e=>setCounseling({...counseling,link:e.target.value})} placeholder="https://provider.com/signup/yourcode" style={{width:"100%",boxSizing:"border-box",padding:"9px 12px",borderRadius:6,border:"1px solid #d0d0d0",fontSize:13}}/>
@@ -2803,7 +2803,7 @@ function SettingsPage(){
             <div style={{padding:"18px 24px",background:"#FBFAF7"}}>
               <a href={counseling.link} target="_blank" rel="noopener noreferrer" style={{display:"inline-block",background:"#7a9c80",color:"#fff",borderRadius:6,padding:"9px 18px",fontSize:13,fontWeight:600,textDecoration:"none",marginBottom:12}}>Take the class {"\u2192"}</a>
               <div style={{fontSize:13.5,fontWeight:700,color:"#434343",marginBottom:2}}>Your attorney code: <span style={{background:"#e7eae5",color:"#3d5c43",borderRadius:6,padding:"2px 10px",letterSpacing:"0.06em"}}>{counseling.code}</span></div>
-              <div style={{fontSize:12.5,color:"#777",lineHeight:1.6}}>Enter it when you sign up for the counseling class {"\u2014"} it covers the cost, so you pay nothing. When you finish, your attorney gets your certificate automatically.</div>
+              <div style={{fontSize:12.5,color:"#777",lineHeight:1.6}}>Enter it when you sign up for the counseling class.</div>
             </div>
           </div>
         </div>
