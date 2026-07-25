@@ -2799,12 +2799,17 @@ function SettingsPage(){
           </div>
 
           <div style={{background:"#fff",borderRadius:10,border:"1px solid #e0e0e0",overflow:"hidden"}}>
-            <div style={{padding:"12px 20px",borderBottom:"1px solid #eee",fontSize:13,fontWeight:700,color:"#434343"}}>How the debtor sees it <span style={{fontSize:11,color:"#999",fontWeight:400,fontStyle:"italic",marginLeft:6}}>(intake, counseling page)</span></div>
+            <div style={{padding:"12px 20px",borderBottom:"1px solid #eee",fontSize:13,fontWeight:700,color:"#434343"}}>How the debtor sees it <span style={{fontSize:11,color:"#999",fontWeight:400,fontStyle:"italic",marginLeft:6}}>(verbatim from the intake\u2019s counseling page \u2014 your link and code slot in)</span></div>
             <div style={{padding:"18px 24px",background:"#FBFAF7"}}>
+              <div style={{fontSize:14,fontWeight:700,color:"#434343",marginBottom:4}}>Take the class</div>
+              <p style={{fontSize:13,color:"#555",lineHeight:1.6,margin:"0 0 12px"}}>Follow the link below to complete the required class. It takes about an hour {"\u2014"} online, on your phone or computer {"\u2014"} and you can stop and come back anytime.</p>
               <a href={counseling.link} target="_blank" rel="noopener noreferrer" style={{display:"inline-block",background:"#7a9c80",color:"#fff",borderRadius:6,padding:"9px 18px",fontSize:13,fontWeight:600,textDecoration:"none",marginBottom:12}}>Take the class {"\u2192"}</a>
               <div style={{fontSize:13.5,fontWeight:700,color:"#434343",marginBottom:2}}>Your attorney code: <span style={{background:"#e7eae5",color:"#3d5c43",borderRadius:6,padding:"2px 10px",letterSpacing:"0.06em"}}>{counseling.code}</span></div>
-              <div style={{fontSize:12.5,color:"#777",lineHeight:1.6}}>Enter it when you sign up for the counseling class.</div>
+              <div style={{fontSize:12.5,color:"#777",lineHeight:1.6,marginBottom:10}}>Enter it when you sign up for the counseling class {"\u2014"} it covers the cost, so you pay nothing.</div>
+              <p style={{fontSize:12.5,color:"#555",lineHeight:1.6,margin:"0 0 10px"}}><strong>When you finish, your attorney gets your certificate automatically</strong> {"\u2014"} as long as you used the attorney code above. If you get a copy of your certificate, you can also add it with the <strong>Counseling class certificate</strong> button on the left. Either way works.</p>
+              <p style={{fontSize:12.5,color:"#555",lineHeight:1.6,margin:0}}>{"\u2713"} You don{"\u2019"}t have to stop. Keep going and finish the rest of this form now. If you haven{"\u2019"}t taken the class by the time you submit, we{"\u2019"}ll send you a friendly reminder with the class link. Your case just can{"\u2019"}t be filed with the court until we have it.</p>
             </div>
+            <div style={{padding:"9px 20px",borderTop:"1px solid #f0f0ed",fontSize:11,color:"#999",fontStyle:"italic",lineHeight:1.5}}>Mirrors the intake verbatim. Note: the cost-covered and automatic-certificate lines reflect the current intake copy and are flagged for genericization (firm arrangements vary) {"\u2014"} when the intake page changes, this preview must change with it.</div>
           </div>
         </div>
       )}
