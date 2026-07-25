@@ -2794,12 +2794,11 @@ function SettingsPage(){
                 <label style={{fontSize:12,fontWeight:600,color:"#666",marginBottom:4,display:"block"}}>Attorney Code</label>
                 <input value={counseling.code} onChange={e=>setCounseling({...counseling,code:e.target.value})} placeholder="449858" style={{width:220,padding:"9px 12px",borderRadius:6,border:"1px solid #d0d0d0",fontSize:13,letterSpacing:"0.06em"}}/>
               </div>
-              <p style={{fontSize:11,color:"#999",margin:"10px 0 0"}}>Saved automatically. In production these are tenant settings {"\u2014"} roughly 30 provider options.</p>
             </div>
           </div>
 
           <div style={{background:"#fff",borderRadius:10,border:"1px solid #e0e0e0",overflow:"hidden"}}>
-            <div style={{padding:"12px 20px",borderBottom:"1px solid #eee",fontSize:13,fontWeight:700,color:"#434343"}}>How the debtor sees it <span style={{fontSize:11,color:"#999",fontWeight:400,fontStyle:"italic",marginLeft:6}}>(verbatim from the intake’s counseling page — your link and code slot in)</span></div>
+            <div style={{padding:"12px 20px",borderBottom:"1px solid #eee",fontSize:13,fontWeight:700,color:"#434343"}}>How the debtor sees it</div>
             <div style={{padding:"18px 24px",background:"#FBFAF7"}}>
               <div style={{fontSize:14,fontWeight:700,color:"#434343",marginBottom:4}}>Take the class</div>
               <p style={{fontSize:13,color:"#555",lineHeight:1.6,margin:"0 0 12px"}}>Follow the link below to complete the required class. The class takes about an hour {"\u2014"} online, on your phone or on a computer.</p>
@@ -2809,7 +2808,6 @@ function SettingsPage(){
               <p style={{fontSize:12.5,color:"#555",lineHeight:1.6,margin:"0 0 10px"}}><strong>When you finish, your attorney gets your certificate automatically</strong> {"\u2014"} as long as you used the attorney code above. If you get a copy of your certificate, you can also add it with the <strong>Counseling class certificate</strong> button on the left. Either way works.</p>
               <p style={{fontSize:12.5,color:"#555",lineHeight:1.6,margin:0}}>{"\u2713"} You don{"\u2019"}t have to stop. Keep going and finish the rest of this form now. If you haven{"\u2019"}t taken the class by the time you submit, we{"\u2019"}ll send you a friendly reminder with the class link. Your case just can{"\u2019"}t be filed with the court until we have it.</p>
             </div>
-            <div style={{padding:"9px 20px",borderTop:"1px solid #f0f0ed",fontSize:11,color:"#999",fontStyle:"italic",lineHeight:1.5}}>Mirrors the intake{"\u2019"}s counseling page verbatim (synced 2026-07-22) {"\u2014"} when the intake page changes, this preview must change with it.</div>
           </div>
         </div>
       )}
